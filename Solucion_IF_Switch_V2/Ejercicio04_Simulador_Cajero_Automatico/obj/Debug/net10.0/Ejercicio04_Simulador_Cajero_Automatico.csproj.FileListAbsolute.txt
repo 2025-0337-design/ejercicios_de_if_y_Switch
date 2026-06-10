@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\bin\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\bin\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\bin\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\bin\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\bin\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\refint\Ejercicio04_Simulador_Cajero_Automatico.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\Ejercicio04_Simulador_Cajero_Automatico.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio04_Simulador_Cajero_Automatico\obj\Debug\net10.0\ref\Ejercicio04_Simulador_Cajero_Automatico.dll

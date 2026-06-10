@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\bin\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\bin\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\bin\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\bin\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\bin\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\refint\Ejercicio09_Dispensador_Bebidas.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\Ejercicio09_Dispensador_Bebidas.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio09_Dispensador_Bebidas\obj\Debug\net10.0\ref\Ejercicio09_Dispensador_Bebidas.dll

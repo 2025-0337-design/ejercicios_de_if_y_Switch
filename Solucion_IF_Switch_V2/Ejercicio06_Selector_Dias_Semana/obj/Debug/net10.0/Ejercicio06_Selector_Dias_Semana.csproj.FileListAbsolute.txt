@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\bin\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\bin\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\bin\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\bin\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\bin\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\refint\Ejercicio06_Selector_Dias_Semana.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\Ejercicio06_Selector_Dias_Semana.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio06_Selector_Dias_Semana\obj\Debug\net10.0\ref\Ejercicio06_Selector_Dias_Semana.dll

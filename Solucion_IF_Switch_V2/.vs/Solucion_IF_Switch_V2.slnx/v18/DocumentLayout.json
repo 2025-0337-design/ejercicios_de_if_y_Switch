@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{128BE0FF-5907-4DAD-9DAC-4998F274B91E}|Ejercicio10_Estaciones_del_A\u00F1o\\Ejercicio10_Estaciones_del_A\u00F1o.csproj|c:\\users\\owner\\desktop\\programas\\c#\\solucion_if_switch_v2\\solucion_if_switch_v2\\ejercicio10_estaciones_del_a\u00F1o\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{128BE0FF-5907-4DAD-9DAC-4998F274B91E}|Ejercicio10_Estaciones_del_A\u00F1o\\Ejercicio10_Estaciones_del_A\u00F1o.csproj|solutionrelative:ejercicio10_estaciones_del_a\u00F1o\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8472D0B-CBAF-4EE9-9A18-33E38848E481}|Ejercicio09_Dispensador_Bebidas\\Ejercicio09_Dispensador_Bebidas.csproj|c:\\users\\owner\\desktop\\programas\\c#\\solucion_if_switch_v2\\solucion_if_switch_v2\\ejercicio09_dispensador_bebidas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8472D0B-CBAF-4EE9-9A18-33E38848E481}|Ejercicio09_Dispensador_Bebidas\\Ejercicio09_Dispensador_Bebidas.csproj|solutionrelative:ejercicio09_dispensador_bebidas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F88EB-BBC8-48A4-8497-1D58600E84C0}|Ejercicio08_Conversor_Roles_Usuario\\Ejercicio08_Conversor_Roles_Usuario.csproj|c:\\users\\owner\\desktop\\programas\\c#\\solucion_if_switch_v2\\solucion_if_switch_v2\\ejercicio08_conversor_roles_usuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554F88EB-BBC8-48A4-8497-1D58600E84C0}|Ejercicio08_Conversor_Roles_Usuario\\Ejercicio08_Conversor_Roles_Usuario.csproj|solutionrelative:ejercicio08_conversor_roles_usuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio10_Estaciones_del_A\u00F1o\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio10_Estaciones_del_A\u00F1o\\Program.cs",
+              "ToolTip": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio10_Estaciones_del_A\u00F1o\\Program.cs",
+              "RelativeToolTip": "Ejercicio10_Estaciones_del_A\u00F1o\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T19:14:36.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio09_Dispensador_Bebidas\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio09_Dispensador_Bebidas\\Program.cs",
+              "ToolTip": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio09_Dispensador_Bebidas\\Program.cs",
+              "RelativeToolTip": "Ejercicio09_Dispensador_Bebidas\\Program.cs",
+              "ViewState": "AgIAAAgAAACAMjMzMzMwwCAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T19:09:40.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio08_Conversor_Roles_Usuario\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio08_Conversor_Roles_Usuario\\Program.cs",
+              "ToolTip": "C:\\Users\\Owner\\Desktop\\programas\\C#\\Solucion_IF_Switch_V2\\Solucion_IF_Switch_V2\\Ejercicio08_Conversor_Roles_Usuario\\Program.cs",
+              "RelativeToolTip": "Ejercicio08_Conversor_Roles_Usuario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T19:06:30.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

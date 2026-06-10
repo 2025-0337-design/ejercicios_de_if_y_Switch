@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Ejercicio01_Control_Acceso_Edad/Ejercicio01_Control_Acceso_Edad.csproj" />
+  <Project Path="Ejercicio02_Sistema_Calificaciones/Ejercicio02_Sistema_Calificaciones.csproj" />
+  <Project Path="Ejercicio03_Verificador_Par_Impar/Ejercicio03_Verificador_Par_Impar.csproj" />
+  <Project Path="Ejercicio04_Simulador_Cajero_Automatico/Ejercicio04_Simulador_Cajero_Automatico.csproj" />
+  <Project Path="Ejercicio05_Clasificador_Temperatura/Ejercicio05_Clasificador_Temperatura.csproj" />
+  <Project Path="Ejercicio06_Selector_Dias_Semana/Ejercicio06_Selector_Dias_Semana.csproj" />
+  <Project Path="Ejercicio07_Calculadora_Basica/Ejercicio07_Calculadora_Basica.csproj" />
+  <Project Path="Ejercicio08_Conversor_Roles_Usuario/Ejercicio08_Conversor_Roles_Usuario.csproj" />
+  <Project Path="Ejercicio09_Dispensador_Bebidas/Ejercicio09_Dispensador_Bebidas.csproj" />
+  <Project Path="Ejercicio10_Estaciones_del_Año/Ejercicio10_Estaciones_del_Año.csproj" />
+</Solution>

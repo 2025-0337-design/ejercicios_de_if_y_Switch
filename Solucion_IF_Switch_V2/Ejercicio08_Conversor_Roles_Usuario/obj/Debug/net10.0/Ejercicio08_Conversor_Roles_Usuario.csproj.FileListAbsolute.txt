@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\bin\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\bin\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\bin\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\bin\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\bin\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\refint\Ejercicio08_Conversor_Roles_Usuario.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\Ejercicio08_Conversor_Roles_Usuario.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio08_Conversor_Roles_Usuario\obj\Debug\net10.0\ref\Ejercicio08_Conversor_Roles_Usuario.dll

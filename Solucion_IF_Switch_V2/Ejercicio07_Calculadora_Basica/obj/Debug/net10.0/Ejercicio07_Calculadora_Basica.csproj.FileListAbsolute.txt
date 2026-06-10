@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\bin\Debug\net10.0\Ejercicio07_Calculadora_Basica.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\bin\Debug\net10.0\Ejercicio07_Calculadora_Basica.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\bin\Debug\net10.0\Ejercicio07_Calculadora_Basica.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\bin\Debug\net10.0\Ejercicio07_Calculadora_Basica.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\bin\Debug\net10.0\Ejercicio07_Calculadora_Basica.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\refint\Ejercicio07_Calculadora_Basica.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\Ejercicio07_Calculadora_Basica.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio07_Calculadora_Basica\obj\Debug\net10.0\ref\Ejercicio07_Calculadora_Basica.dll

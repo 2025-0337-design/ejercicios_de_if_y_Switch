@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\bin\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\bin\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\bin\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\bin\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\bin\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\refint\Ejercicio05_Clasificador_Temperatura.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\Ejercicio05_Clasificador_Temperatura.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio05_Clasificador_Temperatura\obj\Debug\net10.0\ref\Ejercicio05_Clasificador_Temperatura.dll

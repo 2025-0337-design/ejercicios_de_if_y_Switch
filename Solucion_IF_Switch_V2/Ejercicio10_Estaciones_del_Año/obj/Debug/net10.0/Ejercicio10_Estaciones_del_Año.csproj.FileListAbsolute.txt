@@ -1,0 +1,14 @@
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\bin\Debug\net10.0\Ejercicio10_Estaciones_del_Año.exe
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\bin\Debug\net10.0\Ejercicio10_Estaciones_del_Año.deps.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\bin\Debug\net10.0\Ejercicio10_Estaciones_del_Año.runtimeconfig.json
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\bin\Debug\net10.0\Ejercicio10_Estaciones_del_Año.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\bin\Debug\net10.0\Ejercicio10_Estaciones_del_Año.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.AssemblyInfo.cs
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\refint\Ejercicio10_Estaciones_del_Año.dll
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.pdb
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\Ejercicio10_Estaciones_del_Año.genruntimeconfig.cache
+C:\Users\Owner\Desktop\programas\C#\Solucion_IF_Switch_V2\Solucion_IF_Switch_V2\Ejercicio10_Estaciones_del_Año\obj\Debug\net10.0\ref\Ejercicio10_Estaciones_del_Año.dll
